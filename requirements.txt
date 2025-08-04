@@ -1,6 +1,14 @@
 pandas
 numpy
-scikit-learn
+scikit-learn>=1.2
 xgboost
 joblib
 streamlit
+ipykernel
+notebook
+shap 
+matplotlib
+openai
+dotenv
+flask
+flask-session
